@@ -24,3 +24,5 @@ Analyze the feedback shared and share insights
 ```
  Create some question answer based faq document on employee portal, like sample 20 question in md format. it should have question as( q1,q2,..) and ans as (a1.a2...)
 ```
+
+<img width="668" height="476" alt="image" src="https://github.com/user-attachments/assets/beae3f13-2401-43f5-a805-7e1fb3e22544" />
