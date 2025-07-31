@@ -15,3 +15,6 @@ Generate a sample employee survey dataset with columns: EmployeeId,Department, S
 ### Create a name as employee-survey.csv
 <img width="620" height="290" alt="image" src="https://github.com/user-attachments/assets/ad31e716-e832-45d1-95a4-0c4cebead49f" />
 
+```
+Analyze the feedback shared and share insights
+
