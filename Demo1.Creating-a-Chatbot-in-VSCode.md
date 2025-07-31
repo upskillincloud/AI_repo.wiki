@@ -1,6 +1,6 @@
 # Open Visual Studio
 
-## Generate a data-set(Ask mode)
+## Demo1: Generate a data-set(Ask mode)
 
 ```
 Generate a sample employee survey dataset with columns: EmployeeId,Department, SatisfactionRating(1-5), Feedback at least 50 records
@@ -17,4 +17,10 @@ Generate a sample employee survey dataset with columns: EmployeeId,Department, S
 
 ```
 Analyze the feedback shared and share insights
+```
+
+## Demo2: Create a FAQ document
+
+```
+ Create some question answer based faq document on employee portal, like sample 20 question in md format. it should have question as( q1,q2,..) and ans as (a1.a2...)
 ```
