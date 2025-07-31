@@ -3,7 +3,8 @@
 ## Generate a data-set(Ask mode)
 
 ```
-Generate a sample employee survey dataset with columns: EmployeeId,Department, SatisfactionRating(1-5), Feedback
+Generate a sample employee survey dataset with columns: EmployeeId,Department, SatisfactionRating(1-5), Feedback at least 50 records
+
 ```
 <img width="944" height="470" alt="image" src="https://github.com/user-attachments/assets/df3fff50-685a-49b5-a3aa-920dd24a23e1" />
 
