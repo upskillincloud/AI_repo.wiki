@@ -26,3 +26,12 @@ Analyze the feedback shared and share insights
 ```
 
 <img width="668" height="476" alt="image" src="https://github.com/user-attachments/assets/beae3f13-2401-43f5-a805-7e1fb3e22544" />
+
+### Convert it into JSON format
+
+```
+Convert this FAQ document into JSON format suitable for a chatbot.
+
+Include fields: "question","answer", and "category" (use employee portal as a category").
+```
+
