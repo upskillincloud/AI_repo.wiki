@@ -6,3 +6,11 @@
 Generate a sample employee survey dataset with columns: EmployeeId,Department, SatisfactionRating(1-5), Feedback
 ```
 <img width="944" height="470" alt="image" src="https://github.com/user-attachments/assets/df3fff50-685a-49b5-a3aa-920dd24a23e1" />
+
+## Add to a file
+
+<img width="292" height="403" alt="image" src="https://github.com/user-attachments/assets/e4af85ef-4383-4a65-925f-ca5ed1082a1f" />
+
+### Create a name as employee-survey.csv
+<img width="620" height="290" alt="image" src="https://github.com/user-attachments/assets/ad31e716-e832-45d1-95a4-0c4cebead49f" />
+
