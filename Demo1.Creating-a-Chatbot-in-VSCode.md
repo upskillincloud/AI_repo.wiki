@@ -41,3 +41,5 @@ Include fields: "question","answer", and "category" (use employee portal as a ca
 ```
 Create a chat bot app for answering queries from the faq.json file
 ```
+
+<img width="327" height="449" alt="image" src="https://github.com/user-attachments/assets/ef4795c7-248c-4ac8-82ed-01628dcfdad9" />
