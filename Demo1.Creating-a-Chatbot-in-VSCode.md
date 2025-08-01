@@ -46,3 +46,6 @@ Create a chat bot app for answering queries from the faq.json file.Use html/js/c
 
 
 <img width="958" height="523" alt="image" src="https://github.com/user-attachments/assets/cc849395-7a7d-47a7-a971-5d01b905044a" />
+
+# Here is the chatbot
+<img width="803" height="452" alt="image" src="https://github.com/user-attachments/assets/5f95f45b-2423-4e88-a2be-f24031332390" />
