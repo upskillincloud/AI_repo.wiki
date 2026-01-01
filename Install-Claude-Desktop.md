@@ -1,6 +1,6 @@
 1. Download the installer
 1.	Open a browser and go to:
-https://claude.ai/download[[1]](https://github.com/upskillincloud/AI_repo/wiki/_new#fn1)
+https://claude.com/download
 2.	The site auto‑detects your OS and offers:
 o	Claude for Windows (.exe)
 
